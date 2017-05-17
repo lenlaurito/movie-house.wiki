@@ -1,50 +1,50 @@
 # Movie House Wiki
 ## Table of Contents
- - **Movie**
-   - View all Movies
+ - **[Movie](#movie)**
+   - [View all Movies](#viewAllMovies)
      - Request
      - Response
-   - View Movie
+   - [View Movie](#viewMovie)
      - Request
      - Response
-   - Create Movie
+   - [Create Movie](#createMovie)
      - Request
      - Response
-   - Update Movie
+   - [Update Movie](#updateMovie)
      - Request
      - Response
-   - Delete Movie
+   - [Delete Movie](#deleteMovie)
      - Request
      - Response
- - **Cinema**
-   - View all Cinemas
+ - **[Cinema](#cinema)**
+   - [View all Cinemas](#viewAllCinemas)
      - Request
      - Response
-   - View Cinema
+   - [View Cinema](#viewCinema)
      - Request
      - Response
-   - Create Cinema
+   - [Create Cinema](#createCinema)
      - Request
      - Response
-   - Update Cinema
+   - [Update Cinema](#updateCinema)
      - Request
      - Response
-   - Delete Cinema
+   - [Delete Cinema](#deleteCinema)
      - Request
      - Response
- - **Schedule**
-   - View all Schedules
+ - **[Schedule](#schedule)**
+   - [View all Schedules](#viewAllSchedules)
      - Request
      - Response
-   - View Schedule
+   - [View Schedule](#viewSchedule)
      - Request
      - Response
-   - Create Schedule
+   - [Create Schedule](#createSchedule)
      - Request
      - Response
-   - Update Schedule
+   - [Update Schedule](#updateSchedule)
      - Request
      - Response
-   - Delete Schedule
+   - [Delete Schedule](#deleteSchedule)
      - Request
      - Response
