@@ -1,0 +1,50 @@
+# Movie House Wiki
+## Table of Contents
+ - **Movie**
+   - View all Movies
+     - Request
+     - Response
+   - View Movie
+     - Request
+     - Response
+   - Create Movie
+     - Request
+     - Response
+   - Update Movie
+     - Request
+     - Response
+   - Delete Movie
+     - Request
+     - Response
+ - **Cinema**
+   - View all Cinemas
+     - Request
+     - Response
+   - View Cinema
+     - Request
+     - Response
+   - Create Cinema
+     - Request
+     - Response
+   - Update Cinema
+     - Request
+     - Response
+   - Delete Cinema
+     - Request
+     - Response
+ - **Schedule**
+   - View all Schedules
+     - Request
+     - Response
+   - View Schedule
+     - Request
+     - Response
+   - Create Schedule
+     - Request
+     - Response
+   - Update Schedule
+     - Request
+     - Response
+   - Delete Schedule
+     - Request
+     - Response
