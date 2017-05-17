@@ -256,7 +256,7 @@ HTTP Status: `204 NO CONTENT`
   "endDateTime": "2017-02-28 00:00:00",
   "movie": {
     "id": 50,
-    "name": "The Matrix,
+    "name": "The Matrix",
     "genre": "action",
     "duration": 120,
     "description": "Part 1"
@@ -276,7 +276,7 @@ HTTP Status: `204 NO CONTENT`
   "endDateTime": "2017-02-28 00:00:00",
   "movie": {
     "id": 50,
-    "name": "The Matrix,
+    "name": "The Matrix",
     "genre": "action",
     "duration": 120,
     "description": "Part 1"
