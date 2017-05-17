@@ -34,10 +34,10 @@ GET: `/api/v1/movie`
 #### Params
 | Parameter name |   Required   |
 |----------------|--------------|
+| page           | (Optional)   |
+| size           | (Optional)   |
 | genre          | (Optional)   |
 | name           | (Optional)   |
-| offset         | (Optional)   |
-| max            | (Optional)   |
 
 
 ##### Response
@@ -86,9 +86,9 @@ HTTP Status: `204 NO CONTENT`
 ###### Movie Request Body
 ```json
 {
-  "name": "New Movie",
-  "genre": "comedy",
-  "duration": 2,
+  "name": "The Matrix",
+  "genre": "action",
+  "duration": 120,
   "description": "Sample description"
 }
 ```
@@ -96,9 +96,9 @@ HTTP Status: `204 NO CONTENT`
 ```json
 {
   "id": 1,
-  "name": "Movie Name",
-  "genre": "Horror",
-  "duration": 2,
+  "name": "The Matrix",
+  "genre": "action",
+  "duration": 120,
   "description": "Sample description"
 }
 ```
@@ -121,6 +121,8 @@ GET: `/api/v1/cinema`
 #### Params
 | Parameter name |   Required   |
 |----------------|--------------|
+| page           | (Optional)   |
+| size           | (Optional)   |
 | type           | (Optional)   |
 
 ##### Response
@@ -169,16 +171,16 @@ HTTP Status: `204 NO CONTENT`
 ###### Cinema Request Body
 ```json
 {
-  "name": "Cinema 2",
-  "type": "3D"
+  "name": "Cinema A",
+  "type": "Regular"
 }
 ```
 ###### Cinema Response Body
 ```json
 {
   "id": 2,
-  "name": "Cinema 2",
-  "type": "3D"
+  "name": "Cinema A",
+  "type": "Regular"
 }
 ```
 
@@ -198,10 +200,10 @@ GET: `/api/v1/schedule`
 #### Params
 | Parameter name |   Required   |
 |----------------|--------------|
+| page           | (Optional)   |
+| size           | (Optional)   |
 | date           | (Optional)   |
-| schedule       | (Optional)   |
-| offset         | (Optional)   |
-| max            | (Optional)   |
+| movieName      | (Optional)   |
 
 
 ##### Response
@@ -250,28 +252,48 @@ HTTP Status: `204 NO CONTENT`
 ###### Movie Request Body
 ```json
 {
-  "movieId": 1,
-  "cinemaId": 2,
-  "startDateTime": "2017-01-25 18:25:43",
-  "endDateTime": "2017-01-25 20:25:43"
+  "startDateTime": "2017-02-01 00:00:00",
+  "endDateTime": "2017-02-28 00:00:00",
+  "movie": {
+    "id": 50,
+    "name": "The Matrix,
+    "genre": "action",
+    "duration": 120,
+    "description": "Part 1"
+   },
+  "cinema": {
+    "id": 52,
+    "name": "Cinema B",
+    "type": "reg"
+  }
 }
 ```
 ###### Movie Response Body
 ```json
 {
   "id": 1,
-  "movieId": 1,
-  "cinemaId": 2,
-  "startDateTime": "2017-01-25 18:25:43",
-  "endDateTime": "2017-01-25 20:25:43"
+  "startDateTime": "2017-02-01 00:00:00",
+  "endDateTime": "2017-02-28 00:00:00",
+  "movie": {
+    "id": 50,
+    "name": "The Matrix,
+    "genre": "action",
+    "duration": 120,
+    "description": "Part 1"
+   },
+  "cinema": {
+    "id": 52,
+    "name": "Cinema B",
+    "type": "reg"
+  }
 }
 ```
 
 | name           | description                                   | required       | type   |
 |----------------|-----------------------------------------------|----------------|--------|
 | id             | The id of the schedule.                       | auto-generated | Long   |
-| movieId        | The id of the movie.                          |  true          | Movie  |
-| cinemaId       | The id of the cinema.                         |  true          | Cinema |
+| movie          | The movie.                                    |  true          | Movie  |
+| cinema         | The cinema.                                   |  true          | Cinema |
 | startDateTime  | The start time of the schedule.               |  true          | Date   |
 | endDateTime    | The end time of the schedule.                 |  true          | Date   |
 
