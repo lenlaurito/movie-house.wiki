@@ -23,3 +23,12 @@ GET: `/api/v1/movie`
 | size           | (Optional)   |
 | name           | (Optional)   |
 | genre          | (Optional)   |
+
+#### Create Movie
+##### Request
+POST: `/api/v1/movie`
+
+Request Body: [Movie Request Body](#movie-request-body)
+
+#### Response
+HTTP Status: `201 CREATED`
