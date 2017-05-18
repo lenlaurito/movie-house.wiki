@@ -18,3 +18,5 @@
    - [Create Schedule](#createSchedule)
    - [Update Schedule](#updateSchedule)
    - [Delete Schedule](#deleteSchedule)
+
+###Movie
