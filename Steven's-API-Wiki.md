@@ -202,8 +202,8 @@
 | id       | Id of the Schedule  | generated      | Long      |
 | movie       | [Movie Values](#movie-field-values)  | true      | Movie      |
 | cinema       | [Cinema Values](#cinema-field-values)  | true     | Cinema |
-| startDateTime       | Date when the Schedule starts (yyyy-MM-dd HH-mm Z)  | true     | String |
-| endDateTime       | Date when the Schedule ends (yyyy-MM-dd HH-mm Z)  | true     | String |
+| startDateTime       | Date when the Schedule starts (yyyy-MM-dd HH-mm Z)  | true     | Date |
+| endDateTime       | Date when the Schedule ends (yyyy-MM-dd HH-mm Z)  | true     | Date |
 
 ##### Schedule Parameter List
 | name       | values         |description|
