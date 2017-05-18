@@ -31,13 +31,12 @@
 ##### Request
 GET: `/api/v1/movie`
 
-#### Params
-| Filter |   Type   |Required   | Description |
-|----------------|----------------|--------------|--------------|
-| name           | String           | (Optional)   | Return only list of movies with the containing name |
-| genre          | String           | (Optional)   | Return only list of movies with the given genre |
-| offset         | Integer           | (Optional)   | Required with `max`, return list of movies starting with `offset` |
-| max            | Integer           | (Optional)   | Required with `offset`, return `max` list of movies  |
+| Filter |   Type   |Required   | Description |Possible Values   |
+|----------------|----------------|--------------|--------------|--------------|
+| name           | String           | Optional   | Return only list of movies with the containing name | |
+| genre          | String           | Optional   | Return only list of movies with the given genre |<ul><li>`ACTION`</li><li>`ADVENTURE`</li><li>`COMEDY`</li><li>`HORROR`</li><li>`SCIENCE_FICTION`</li></ul> |
+| offset         | Integer           | Optional   | Required with `max`, return list of movies starting with `offset` | |
+| max            | Integer           | Optional   | Required with `offset`, return `max` list of movies  | |
 
 
 ##### Response
@@ -94,12 +93,12 @@ HTTP Status: `204 NO CONTENT`
 ```
 ###### Permissible Fields
 
-| Element/ Attribute           | Description                                   | POST       | Type   |
-|----------------|-----------------------------------------------|----------------|--------|
-| name           | The name of the movie.                        |  Required          | String |
-| genre          | The genre of the movie. Possible values: `ACTION`, `ADVENTURE`, `COMEDY`, `HORROR`, `SCIENCE_FICTION`                       |  Required          | String |
-| duration       | The duration of the movie in *minutes*.                    |  Required          | Integer|
-| description    | The description of the movie.                 |  Optional         | String |
+| Element/ Attribute           | Description                                   | POST       | Type   |Possible Values   |
+|----------------|-----------------------------------------------|----------------|--------|--------|
+| name           | The name of the movie.                        |  Required          | String |    |
+| genre          | The genre of the movie.                      |  Required          | String | <ul><li>`ACTION`</li><li>`ADVENTURE`</li><li>`COMEDY`</li><li>`HORROR`</li><li>`SCIENCE_FICTION`</li></ul>   |
+| duration       | The duration of the movie in *minutes*.                    |  Required          | Integer|    |
+| description    | The description of the movie.                 |  Optional         | String |    |
 
 
 ###### Movie Response Body
@@ -179,10 +178,10 @@ HTTP Status: `204 NO CONTENT`
 
 ###### Permissible Fields
 
-| Element/ Attribute           | Description                                   | POST       | Type   |
-|----------------|-----------------------------------------------|----------------|--------|
-| name           | The name of cinema.                        |  Required          | String |
-| type          | The type of cinema. Possible values: `IMAX`, `SPECIAL`, `STANDARD`                       |  Required          | String |
+| Element/ Attribute           | Description                                   | POST       | Type   |Possible Values   |
+|----------------|-----------------------------------------------|----------------|--------|--------|
+| name           | The name of cinema.                        |  Required          | String | |
+| type          | The type of cinema.  |  Required          | String |<ul><li>`IMAX`</li><li>`SPECIAL`</li><li>`STANDARD`</li></ul> |
 
 
 ###### Cinema Response Body
@@ -266,12 +265,12 @@ HTTP Status: `204 NO CONTENT`
 
 ###### Permissible Fields
 
-| Element/ Attribute           | Description                                   | POST       | Type   | Format   |
-|----------------|-----------------------------------------------|----------------|--------|--------|
-| movieId           | The id of the movie.                        |  Required          | Integer | |
+| Element/ Attribute           | Description                                   | POST       | Type   |
+|----------------|-----------------------------------------------|----------------|--------|
+| movieId           | The id of the movie.                        |  Required          | Integer |
 | cinemaId          | The id of the cinema.                      |  Required          | Integer | |
-| startDateTime       | The scheduled start date of the movie.                    |  Required          | Date|`yyyy-MM-dd HH:mm:ss` |
-| endDateTime    | The scheduled end date of the movie.                |  Required         | Date |`yyyy-MM-dd HH:mm:ss` |
+| startDateTime       | The scheduled start date of the movie. Date format is limited to `yyyy-MM-dd HH:mm:ss`                    |  Required          | Date|
+| endDateTime    | The scheduled end date of the movie.  Date format is limited to `yyyy-MM-dd HH:mm:ss`                |  Required         | Date |
 
 
 ###### Schedule Response Body
