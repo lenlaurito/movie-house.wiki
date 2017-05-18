@@ -7,17 +7,17 @@
    - [Update Movie](#update-movie)
    - [Delete Movie](#delete-movie)
  - **[Cinema](#cinema)**
-   - [View all Cinemas](#viewAllCinemas)
-   - [View Cinema](#viewCinema)
-   - [Create Cinema](#createCinema)
-   - [Update Cinema](#updateCinema)
-   - [Delete Cinema](#deleteCinema)
+   - [View all Cinemas](#view-all-cinemas)
+   - [View Cinema](#view-cinema)
+   - [Create Cinema](#create-cinema)
+   - [Update Cinema](#update-cinema)
+   - [Delete Cinema](#delete-cinema)
  - **[Schedule](#schedule)**
-   - [View all Schedules](#viewAllSchedules)
-   - [View Schedule](#viewSchedule)
-   - [Create Schedule](#createSchedule)
-   - [Update Schedule](#updateSchedule)
-   - [Delete Schedule](#deleteSchedule)
+   - [View all Schedules](#view-all-schedules)
+   - [View Schedule](#view-schedule)
+   - [Create Schedule](#create-schedule)
+   - [Update Schedule](#update-schedule)
+   - [Delete Schedule](#delete-schedule)
 
 # Movie 
 
