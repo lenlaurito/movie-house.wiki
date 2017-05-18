@@ -96,12 +96,12 @@ Body:
   "description": "All about legos..." 
 }
 ```
-| name                   | description                                                    | required | type    |
-|------------------------|----------------------------------------------------------------|----------|---------|
-| name                   | The name of the movie.                                         | true     | String  |
-| genre                  | The genre of the movie. (values are based on GenreType enum)   | true     | enum    |
-| duration               | The duration of the movie.                                     | true     | Integer |
-| description            | The description of the movie.                                  | false    | String  |
+| name                   | description                                                  | required | type      |
+|------------------------|--------------------------------------------------------------|----------|-----------|
+| name                   | The name of the movie.                                       | true     | String    |
+| genre                  | The genre of the movie.                                      | true     | GenreType |
+| duration               | The duration of the movie.                                   | true     | Integer   |
+| description            | The description of the movie.                                | false    | String    |
 
 * #### Response
 HTTP Status: `201 CREATED`
@@ -139,12 +139,12 @@ Body:
   "description": "All about lego Batman..." 
 }
 ```
-| name                   | description                                                    | required | type    |
-|------------------------|----------------------------------------------------------------|----------|---------|
-| name                   | The name of the movie.                                         | true     | String  |
-| genre                  | The genre of the movie. (values are based on GenreType enum)   | true     | enum    |
-| duration               | The duration of the movie.                                     | true     | Integer |
-| description            | The description of the movie.                                  | false    | String  |
+| name                   | description                                                  | required | type      |
+|------------------------|--------------------------------------------------------------|----------|-----------|
+| name                   | The name of the movie.                                       | true     | String    |
+| genre                  | The genre of the movie.                                      | true     | GenreType |
+| duration               | The duration of the movie.                                   | true     | Integer   |
+| description            | The description of the movie.                                | false    | String    |
 
 * #### Response
 HTTP Status: `200 OK`
@@ -251,10 +251,10 @@ Body:
   "type": cinemaType.STANDARD 
 }
 ```
-| name                   | description                                                    | required | type    |
-|------------------------|----------------------------------------------------------------|----------|---------|
-| name                   | The name of the cinema.                                        | true     | String  |
-| type                   | The type of the cinema. (values are based on CinemaType enum)  | true     | enum    |
+| name                   | description                                                 | required | type       |
+|------------------------|-------------------------------------------------------------|----------|------------|
+| name                   | The name of the cinema.                                     | true     | String     |
+| type                   | The type of the cinema.                                     | true     | CinemaType |
 
 * #### Response
 HTTP Status: `201 CREATED`
@@ -286,10 +286,10 @@ Body:
   "type": cinemaType.IMAX
 }
 ```
-| name                   | description                                                    | required | type    |
-|------------------------|----------------------------------------------------------------|----------|---------|
-| name                   | The name of the cinema.                                        | true     | String  |
-| type                   | The type of the cinema. (values are based on CinemaType enum)  | true     | enum    |
+| name                   | description                                                 | required | type       |
+|------------------------|-------------------------------------------------------------|----------|------------|
+| name                   | The name of the cinema.                                     | true     | String     |
+| type                   | The type of the cinema.                                     | true     | CinemaType |
 
 * #### Response
 HTTP Status: `200 OK`
