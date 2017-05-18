@@ -247,7 +247,7 @@ DELETE : `/api/v1/schedule/{scheduleId}`
 #### Response
 HTTP Status: `204 NO CONTENT`
 
-###### Movie Request Body
+###### Schedule Request Body
 ```json
 {
   "movieId": 1,
@@ -256,7 +256,7 @@ HTTP Status: `204 NO CONTENT`
   "endDateTime": "2017-01-25 20:25:43"
 }
 ```
-###### Movie Response Body
+###### Schedule Response Body
 ```json
 {
   "id": 1,
