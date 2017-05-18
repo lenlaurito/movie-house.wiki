@@ -19,4 +19,289 @@
    - [Update Schedule](#updateSchedule)
    - [Delete Schedule](#deleteSchedule)
 
-###Movie
+# Movie 
+
+### View all Movies
+* #### Request
+GET: `/api/v1/movie`
+
+Params: offset, max, name, genre
+
+Body:
+-none-
+
+* #### Response
+HTTP Status: `200 OK`
+
+Body: 
+```json
+{
+  "id": 1,
+  "name": "The Lego Movie",
+  "genre": genreType.ANIMATION,
+  "duration": 120,
+  "description": "All about legos..." 
+}
+```
+| name                   | description                                                     |
+|------------------------|-----------------------------------------------------------------|
+| id                     | The id of the movie.                                            |
+| name                   | The name of the movie.                                          |
+| genre                  | The genre of the movie. (values are based on GenreType enum)    |
+| duration               | The duration of the movie.                                      |
+| description            | The description of the movie.                                   |   
+
+### View Movie
+* #### Request
+GET: `/api/v1/movie/{movieId}`
+
+Params: 
+
+Body:
+-none-
+
+* #### Response
+HTTP Status: `200 OK`
+
+Body: 
+```json
+{
+  "id": 1,
+  "name": "The Lego Movie",
+  "genre": genreType.ANIMATION,
+  "duration": 120,
+  "description": "All about legos..." 
+}
+```
+| name                   | description                                                     |
+|------------------------|-----------------------------------------------------------------|
+| id                     | The id of the movie.                                            |
+| name                   | The name of the movie.                                          |
+| genre                  | The genre of the movie. (values are based on GenreType enum)    |
+| duration               | The duration of the movie.                                      |
+| description            | The description of the movie.                                   | 
+
+### Create Movie
+* #### Request
+POST: `/api/v1/movie`
+
+Params: 
+
+Body:
+```json
+{
+  "name": "The Lego Movie",
+  "genre": genreType.ANIMATION,
+  "duration": 120,
+  "description": "All about legos..." 
+}
+```
+
+* #### Response
+HTTP Status: `201 CREATED`
+
+Body: 
+```json
+{
+  "id": 1,
+  "name": "The Lego Movie",
+  "genre": genreType.ANIMATION,
+  "duration": 120,
+  "description": "All about legos..." 
+}
+```
+| name                   | description                                                     |
+|------------------------|-----------------------------------------------------------------|
+| id                     | The id of the movie.                                            |
+| name                   | The name of the movie.                                          |
+| genre                  | The genre of the movie. (values are based on GenreType enum)    |
+| duration               | The duration of the movie.                                      |
+| description            | The description of the movie.                                   | 
+
+### Update Movie
+* #### Request
+PUT: `/api/v1/movie/{movieId}`
+
+Params: 
+
+Body:
+```json
+{
+  "name": "The Lego Batman Movie",
+  "genre": genreType.ANIMATION,
+  "duration": 120,
+  "description": "All about lego Batman..." 
+}
+```
+
+* #### Response
+HTTP Status: `200 OK`
+
+Body: 
+```json
+{
+  "id": 1,
+  "name": "The Lego Batman Movie",
+  "genre": genreType.ANIMATION,
+  "duration": 120,
+  "description": "All about lego Batman..." 
+}
+```
+| name                   | description                                                     |
+|------------------------|-----------------------------------------------------------------|
+| id                     | The id of the movie.                                            |
+| name                   | The name of the movie.                                          |
+| genre                  | The genre of the movie. (values are based on GenreType enum)    |
+| duration               | The duration of the movie.                                      |
+| description            | The description of the movie.                                   | 
+
+### Delete Movie
+* #### Request
+POST: `/api/v1/movie/{movieId}`
+
+Params: 
+
+Body:
+-none-
+
+* #### Response
+HTTP Status: `204 NO CONTENT`
+
+Body: 
+-none-
+
+***
+
+# Cinema 
+
+### View all Cinemas
+* #### Request
+GET: `/api/v1/cinema`
+
+Params: offset, max, type
+
+Body:
+-none-
+
+* #### Response
+HTTP Status: `200 OK`
+
+Body: 
+```json
+{
+  "id": 1,
+  "name": "Cinema 1",
+  "type": cinemaType.STANDARD
+}
+```
+| name                   | description                                                     |
+|------------------------|-----------------------------------------------------------------|
+| id                     | The id of the cinema.                                           |
+| name                   | The name of the cinema.                                         |
+| type                   | The type of cinema. (values are based on CinemaType enum)       |  
+
+### View Cinema
+* #### Request
+GET: `/api/v1/cinema/{cinemaId}`
+
+Params: 
+
+Body:
+-none-
+
+* #### Response
+HTTP Status: `200 OK`
+
+Body: 
+```json
+{
+  "id": 1,
+  "name": "Cinema 1",
+  "type": cinemaType.STANDARD
+}
+```
+| name                   | description                                                     |
+|------------------------|-----------------------------------------------------------------|
+| id                     | The id of the cinema.                                           |
+| name                   | The name of the cinema.                                         |
+| type                   | The type of cinema. (values are based on CinemaType enum)       | 
+
+### Create Cinema
+* #### Request
+POST: `/api/v1/cinema`
+
+Params: 
+
+Body:
+```json
+{
+  "name": "Cinema 1",
+  "type": cinemaType.STANDARD 
+}
+```
+
+* #### Response
+HTTP Status: `201 CREATED`
+
+Body: 
+```json
+{
+  "id": 1,
+  "name": "Cinema 1",
+  "type": cinemaType.STANDARD 
+}
+```
+| name                   | description                                                     |
+|------------------------|-----------------------------------------------------------------|
+| id                     | The id of the cinema.                                           |
+| name                   | The name of the cinema.                                         |
+| type                   | The type of cinema. (values are based on CinemaType enum)       | 
+
+### Update Cinema
+* #### Request
+PUT: `/api/v1/cinema/{cinemaId}`
+
+Params: 
+
+Body:
+```json
+{
+  "name": "Cinema 2",
+  "type": cinemaType.IMAX
+}
+```
+
+* #### Response
+HTTP Status: `200 OK`
+
+Body: 
+```json
+{
+  "id": 1,
+  "name": "Cinema 2",
+  "type": cinemaType.IMAX 
+}
+```
+| name                   | description                                                     |
+|------------------------|-----------------------------------------------------------------|
+| id                     | The id of the cinema.                                           |
+| name                   | The name of the cinema.                                         |
+| type                   | The type of cinema. (values are based on CinemaType enum)       | 
+
+### Delete Cinema
+* #### Request
+POST: `/api/v1/cinema/{cinemaId}`
+
+Params: 
+
+Body:
+-none-
+
+* #### Response
+HTTP Status: `204 NO CONTENT`
+
+Body: 
+-none-
+
+***
+
