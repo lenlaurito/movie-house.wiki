@@ -269,7 +269,7 @@ HTTP Status: `204 NO CONTENT`
 |----------------|-----------------------------------------------|----------------|--------|
 | movieId           | The id of the movie.                        |  Required          | Integer |
 | cinemaId          | The id of the cinema.                      |  Required          | Integer | |
-| startDateTime       | The scheduled start date of the movie. Date format is limited to `yyyy-MM-dd HH:mm:ss`                    |  Required          | Date|
+| startDateTime       | The scheduled start date of the movie. </br>Date format is limited to `yyyy-MM-dd HH:mm:ss`                    |  Required          | Date|
 | endDateTime    | The scheduled end date of the movie.  Date format is limited to `yyyy-MM-dd HH:mm:ss`                |  Required         | Date |
 
 
