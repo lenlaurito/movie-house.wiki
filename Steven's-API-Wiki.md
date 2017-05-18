@@ -1,23 +1,23 @@
 # Movie House Wiki
 ## Table of Contents
 - [Cinema](#cinema)
-  - View Cinema
-  - View All Cinema
-  - Create Cinema
-  - Update Cinema
-  - Delete Cinema
+  - [View Cinema](#view-cinema)
+  - [View All Cinema](#view-all-cinema)
+  - [Create Cinema](#-cinema)
+  - [Update Cinema](#update-cinema)
+  - [Delete Cinema](#delete-cinema)
 - [Movie](#movie)
-  - View Movie
-  - View All Movie
-  - Create Movie
-  - Update Movie
-  - Delete Movie
+  - [View Movie](#view-movie)
+  - [View All Movie](#view-all-movie)
+  - [Create Movie](#create-movie)
+  - [Update Movie](#update-movie)
+  - [Delete Movie](#delete-movie)
 - [Schedule](#schedule)
-  - View Schedule
-  - View All Schedule
-  - Create Schedule
-  - Update Schedule
-  - Delete Schedule
+  - [View Schedule](#view-schedule)
+  - [View All Schedule](#view-all-schedule)
+  - [Create Schedule](#create-schedule)
+  - [Update Schedule](#update-schedule)
+  - [Delete Schedule](#delete-schedule)
 
 
 ### Cinema
@@ -107,7 +107,7 @@
 ```json
 {
   "name": "Movie Name",
-  "genre": "Comedy",
+  "genre": "COMEDY",
   "duration": 60,
   "description": "I am a description"
 }
@@ -118,7 +118,7 @@
 {
   "id": 1,
   "name": "Movie Name",
-  "genre": "Comedy",
+  "genre": "COMEDY",
   "duration": 60,
   "description": "I am a description"
 }
@@ -126,11 +126,11 @@
 ##### Movie Field Values
 | name       | description         | required | type        |
 |------------|---------------------|----------|------------ |
-| id       | id of the Movie  | generated      | Long      |
+| id       | Id of the Movie  | generated      | Long      |
 | name       | Name of the Movie  | true      | String      |
 | genre       | Genre of the Movie  | true     | Movie.GENRE |
-| duration       | How long the movie finishes (In Minutes)  | true     | Integer |
-| description       | Description of the cinema  | false     | String |
+| duration       | How long the Movie finishes (In Minutes)  | true     | Integer |
+| description       | Description of the Movie  | false     | String |
 
 ##### Movie Parameter List
 | name       | values         |
@@ -183,7 +183,7 @@
   "movie": {
         "id": 5,
         "name": "Movie Name",
-        "genre": "Comedy",
+        "genre": "COMEDY",
         "duration": "60 min",
         "description": "I am a description"
   },		
@@ -202,8 +202,8 @@
 | id       | Id of the Schedule  | generated      | Long      |
 | movie       | [Movie Values](#movie-field-values)  | true      | Movie      |
 | cinema       | [Cinema Values](#cinema-field-values)  | true     | Cinema |
-| startDateTime       | Date when the schedule starts (yyyy-MM-dd HH-mm Z)  | true     | String |
-| endDateTime       | Date when the schedule ends (yyyy-MM-dd HH-mm Z)  | true     | String |
+| startDateTime       | Date when the Schedule starts (yyyy-MM-dd HH-mm Z)  | true     | String |
+| endDateTime       | Date when the Schedule ends (yyyy-MM-dd HH-mm Z)  | true     | String |
 
 ##### Schedule Parameter List
 | name       | values         |
