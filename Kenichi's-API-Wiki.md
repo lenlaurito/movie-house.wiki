@@ -1,12 +1,13 @@
 # Movie House Wiki
 ## Table of Contents
  - **[Movie](#movie)**
-   - [View all Movies](#view-All-Movies)
-   - [View Movie](#view-Movie)
-   - [Create Movie](#create-Movie)
-   - [Update Movie](#update-Movie)
-   - [Delete Movie](#delete-Movie)
-   - [Movie Request Body](#movie-Request-Body)
+   - [View all Movies](#view-all-movies)
+   - [View Movie](#view-movie)
+   - [Create Movie](#create-movie)
+   - [Update Movie](#update-movie)
+   - [Delete Movie](#delete-movie)
+   - [Movie Request Body](#movie-request-body)
+   - [Movie Response Body](#movie-response-body)
  - **[Cinema](#cinema)**
    - [View all Cinemas](#viewAllCinemas)
    - [View Cinema](#viewCinema)
