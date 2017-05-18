@@ -96,7 +96,7 @@ Body:
   "description": "All about legos..." 
 }
 ```
-| name                   | description                                                    | Required | Type    |
+| name                   | description                                                    | required | type    |
 |------------------------|----------------------------------------------------------------|----------|---------|
 | name                   | The name of the movie.                                         | true     | String  |
 | genre                  | The genre of the movie. (values are based on GenreType enum)   | true     | enum    |
@@ -139,7 +139,7 @@ Body:
   "description": "All about lego Batman..." 
 }
 ```
-| name                   | description                                                    | Required | Type    |
+| name                   | description                                                    | required | type    |
 |------------------------|----------------------------------------------------------------|----------|---------|
 | name                   | The name of the movie.                                         | true     | String  |
 | genre                  | The genre of the movie. (values are based on GenreType enum)   | true     | enum    |
@@ -251,7 +251,7 @@ Body:
   "type": cinemaType.STANDARD 
 }
 ```
-| name                   | description                                                    | Required | Type    |
+| name                   | description                                                    | required | type    |
 |------------------------|----------------------------------------------------------------|----------|---------|
 | name                   | The name of the cinema.                                        | true     | String  |
 | type                   | The type of the cinema. (values are based on CinemaType enum)  | true     | enum    |
@@ -286,7 +286,7 @@ Body:
   "type": cinemaType.IMAX
 }
 ```
-| name                   | description                                                    | Required | Type    |
+| name                   | description                                                    | required | type    |
 |------------------------|----------------------------------------------------------------|----------|---------|
 | name                   | The name of the cinema.                                        | true     | String  |
 | type                   | The type of the cinema. (values are based on CinemaType enum)  | true     | enum    |
@@ -402,7 +402,7 @@ Body:
   "endDateTime": "2017-01-31 00:00 +0800"
 }
 ```
-| name                   | description                                                    | Required | Type    |
+| name                   | description                                                    | required | type    |
 |------------------------|----------------------------------------------------------------|----------|---------|
 | movieId                | The id of the movie showing for this schedule.                 | true     | Integer |
 | cinemaId               | The id of the cinema used for this schedule.                   | true     | Integer |
@@ -445,7 +445,7 @@ Body:
   "endDateTime": "2017-02-28 00:00 +0800"
 }
 ```
-| name                   | description                                                    | Required | Type    |
+| name                   | description                                                    | required | type    |
 |------------------------|----------------------------------------------------------------|----------|---------|
 | movieId                | The id of the movie showing for this schedule.                 | true     | Integer |
 | cinemaId               | The id of the cinema used for this schedule.                   | true     | Integer |
