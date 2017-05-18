@@ -305,3 +305,155 @@ Body:
 
 ***
 
+# Schedule 
+
+### View all Schedules
+* #### Request
+GET: `/api/v1/schedule`
+
+Params: offset, max, date, movie
+
+Body:
+-none-
+
+* #### Response
+HTTP Status: `200 OK`
+
+Body: 
+```json
+{
+  "id": 1,
+  "movieId": 2,
+  "cinemaId": 3,
+  "startDateTime": "2017-01-01 10:00 +0800",
+  "endDateTime": "2017-01-31 00:00 +0800"
+}
+```
+| name                   | description                                                     |
+|------------------------|-----------------------------------------------------------------|
+| id                     | The id of the cinema.                                           |
+| movieId                | The id of the movie showing for this schedule.                  |
+| cinemaId               | The id of the cinema used for this schedule.                    |
+| startDateTime          | The starting screening date and time.                           |
+| endDateTime            | The ending screening date and time.                             |
+
+### View Schedule
+* #### Request
+GET: `/api/v1/schedule/{scheduleId}`
+
+Params: 
+
+Body:
+-none-
+
+* #### Response
+HTTP Status: `200 OK`
+
+Body: 
+```json
+{
+  "id": 1,
+  "movieId": 2,
+  "cinemaId": 3,
+  "startDateTime": "2017-01-01 10:00 +0800",
+  "endDateTime": "2017-01-31 00:00 +0800"
+}
+```
+| name                   | description                                                     |
+|------------------------|-----------------------------------------------------------------|
+| id                     | The id of the cinema.                                           |
+| movieId                | The id of the movie showing for this schedule.                  |
+| cinemaId               | The id of the cinema used for this schedule.                    |
+| startDateTime          | The starting screening date and time.                           |
+| endDateTime            | The ending screening date and time.                             |
+
+### Create Schedule
+* #### Request
+POST: `/api/v1/schedule`
+
+Params: 
+
+Body:
+```json
+{
+  "movieId": 2,
+  "cinemaId": 3,
+  "startDateTime": "2017-01-01 10:00 +0800",
+  "endDateTime": "2017-01-31 00:00 +0800"
+}
+```
+
+* #### Response
+HTTP Status: `201 CREATED`
+
+Body: 
+```json
+{
+  "id": 1,
+  "movieId": 2,
+  "cinemaId": 3,
+  "startDateTime": "2017-01-01 10:00 +0800",
+  "endDateTime": "2017-01-31 00:00 +0800" 
+}
+```
+| name                   | description                                                     |
+|------------------------|-----------------------------------------------------------------|
+| id                     | The id of the cinema.                                           |
+| movieId                | The id of the movie showing for this schedule.                  |
+| cinemaId               | The id of the cinema used for this schedule.                    |
+| startDateTime          | The starting screening date and time.                           |
+| endDateTime            | The ending screening date and time.                             |
+
+### Update Schedule
+* #### Request
+PUT: `/api/v1/schedule/{scheduleId}`
+
+Params: 
+
+Body:
+```json
+{
+  "movieId": 4,
+  "cinemaId": 5,
+  "startDateTime": "2017-02-01 10:00 +0800",
+  "endDateTime": "2017-02-28 00:00 +0800"
+}
+```
+
+* #### Response
+HTTP Status: `200 OK`
+
+Body: 
+```json
+{
+  "id": 1,
+  "movieId": 4,
+  "cinemaId": 5,
+  "startDateTime": "2017-02-01 10:00 +0800",
+  "endDateTime": "2017-02-28 00:00 +0800"
+}
+```
+| name                   | description                                                     |
+|------------------------|-----------------------------------------------------------------|
+| id                     | The id of the cinema.                                           |
+| movieId                | The id of the movie showing for this schedule.                  |
+| cinemaId               | The id of the cinema used for this schedule.                    |
+| startDateTime          | The starting screening date and time.                           |
+| endDateTime            | The ending screening date and time.                             |
+
+### Delete Schedule
+* #### Request
+POST: `/api/v1/schedule/{scheduleId}`
+
+Params: 
+
+Body:
+-none-
+
+* #### Response
+HTTP Status: `204 NO CONTENT`
+
+Body: 
+-none-
+
+
