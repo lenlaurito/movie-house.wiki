@@ -208,7 +208,7 @@
 ##### Schedule Parameter List
 | name       | values         |
 |------------|----------------|
-| date | Dates in yyyy-MM-dd format |
+| date | Date in yyyy-MM-dd format |
 | movieId | [Movie Id Values](#movie-field-values) |
 | offset| Integer |
 | max | Integer |
