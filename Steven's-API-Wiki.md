@@ -69,10 +69,10 @@
 | name       | Name of the Cinema  | true     | String      |
 | type       | Type of the cinema  | true     | Cinema.TYPE |
 
-##### Cinema Parameter List
-| name       | values         |
-|------------|----------------|
-| type| STANDARD, IMAX |
+##### Cinema Parameter List (All Optional)
+| name       | values         |description|
+|------------|----------------|---------------|
+| type| STANDARD, IMAX |Returns all Cinemas with the specified type|
 
 
 
@@ -132,12 +132,12 @@
 | duration       | How long the Movie finishes (In Minutes)  | true     | Integer |
 | description       | Description of the Movie  | false     | String |
 
-##### Movie Parameter List
-| name       | values         |
-|------------|----------------|
-| genre | ACTION, COMEDY, DRAMA, HORROR, SCIFI |
-| offset| Integer |
-| max | Integer |
+##### Movie Parameter List (All Optional)
+| name       | values         |description|
+|------------|----------------|----------------|
+| genre | ACTION, COMEDY, DRAMA, HORROR, SCIFI |Returns all Movies with the specified movie genre|
+| offset| Integer |Required with max, returns paginated list of all Movies requested|
+| max | Integer |Required with offset, returns paginated list of all Movies requested|
 
 
 ### Schedule
@@ -206,9 +206,9 @@
 | endDateTime       | Date when the Schedule ends (yyyy-MM-dd HH-mm Z)  | true     | String |
 
 ##### Schedule Parameter List
-| name       | values         |
-|------------|----------------|
-| date | Date in yyyy-MM-dd format |
-| movieId | [Movie Id Values](#movie-field-values) |
-| offset| Integer |
-| max | Integer |
+| name       | values         |description|
+|------------|----------------|-------------|
+| date | Date in yyyy-MM-dd format | Returns all Schedule with the specified date|
+| movieId | [Movie Id Values](#movie-field-values) | Returns all Schedule with the specified movie id|
+| offset| Integer |Required with max, returns paginated list of Schedule requested|
+| max | Integer |Required with offset, returns paginated list of Schedule requested|
