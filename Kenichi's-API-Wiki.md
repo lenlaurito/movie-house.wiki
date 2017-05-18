@@ -6,6 +6,7 @@
    - [Create Movie](#createMovie)
    - [Update Movie](#updateMovie)
    - [Delete Movie](#deleteMovie)
+   - [Movie Request Body](#movieRequestBody)
  - **[Cinema](#cinema)**
    - [View all Cinemas](#viewAllCinemas)
    - [View Cinema](#viewCinema)
