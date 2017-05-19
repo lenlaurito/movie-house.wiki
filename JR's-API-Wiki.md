@@ -95,10 +95,10 @@ HTTP Status: `204 NO CONTENT`
 
 | Element/ Attribute           | Description                                   | POST       | Type   |Possible Values   |
 |----------------|-----------------------------------------------|----------------|--------|--------|
-| name           | The name of the movie.                        |  Required          | String |    |
-| genre          | The genre of the movie.                      |  Required          | String | <ul><li>`ACTION`</li><li>`ADVENTURE`</li><li>`COMEDY`</li><li>`HORROR`</li><li>`SCIENCE_FICTION`</li></ul>   |
-| duration       | The duration of the movie in *minutes*.                    |  Required          | Integer|    |
-| description    | The description of the movie.                 |  Optional         | String |    |
+| name           | The `name` of the movie.                        |  Required          | String |    |
+| genre          | The `genre` of the movie.                      |  Required          | String | <ul><li>`ACTION`</li><li>`ADVENTURE`</li><li>`COMEDY`</li><li>`HORROR`</li><li>`SCIENCE_FICTION`</li></ul>   |
+| duration       | The `duration` of the movie in *minutes*.                    |  Required          | Integer|    |
+| description    | The `description` of the movie.                 |  Optional         | String |    |
 
 
 ###### Movie Response Body
@@ -123,7 +123,7 @@ GET: `/api/v1/cinema`
 #### Params
 | Filter |   Type   |Required   | Description |
 |----------------|----------------|--------------|--------------|
-| type          | String           | Optional   | Return only list of cinemas with the specific type |
+| type          | String           | Optional   | Return only list of cinemas with the specific `type` |
 
 ##### Response
 HTTP Status: `200 OK`
@@ -180,8 +180,8 @@ HTTP Status: `204 NO CONTENT`
 
 | Element/ Attribute           | Description                                   | POST       | Type   |Possible Values   |
 |----------------|-----------------------------------------------|----------------|--------|--------|
-| name           | The name of cinema.                        |  Required          | String | |
-| type          | The type of cinema.  |  Required          | String |<ul><li>`IMAX`</li><li>`SPECIAL`</li><li>`STANDARD`</li></ul> |
+| name           | The `name` of cinema.                        |  Required          | String | |
+| type          | The `type` of cinema.  |  Required          | String |<ul><li>`IMAX`</li><li>`SPECIAL`</li><li>`STANDARD`</li></ul> |
 
 
 ###### Cinema Response Body
@@ -204,7 +204,7 @@ GET: `/api/v1/schedule`
 #### Params
 | Filter |   Type   |Required   | Description |
 |----------------|----------------|--------------|--------------|
-| date           | Date           | (Optional)   | Return only list of movie schedules within the given date. Date format should be `yyyy-MM-dd` |
+| date           | Date           | (Optional)   | Return only list of movie schedules within the given `date`. <br />Date format should be `yyyy-MM-dd` |
 | movieId          | Integer           | (Optional)   | Return only the schedules for the specific `movieId` |
 | offset         | Integer           | (Optional)   | Required with `max`, return list of movies starting with `offset` |
 | max            | Integer           | (Optional)   | Required with `offset`, return `max` list of movies  |
@@ -267,10 +267,10 @@ HTTP Status: `204 NO CONTENT`
 
 | Element/ Attribute           | Description                                   | POST       | Type   |
 |----------------|-----------------------------------------------|----------------|--------|
-| movieId           | The id of the movie.                        |  Required          | Integer |
-| cinemaId          | The id of the cinema.                      |  Required          | Integer | |
-| startDateTime       | The scheduled start date of the movie. <br />Date format is limited to `yyyy-MM-dd HH:mm:ss`                    |  Required          | Date|
-| endDateTime    | The scheduled end date of the movie.  Date format is limited to `yyyy-MM-dd HH:mm:ss`                |  Required         | Date |
+| movieId           | The `movieId` of the movie.                        |  Required          | Integer |
+| cinemaId          | The `cinemaId` of the cinema.                      |  Required          | Integer | |
+| startDateTime       | The scheduled start of screening time of the movie represented in `startDateTime`. <br />Date format is limited to `yyyy-MM-dd HH:mm:ss` (24-hour format)                    |  Required          | Date|
+| endDateTime    | The scheduled end of screening time of the movie represented in `endDateTime`. <br />Date format is limited to `yyyy-MM-dd HH:mm:ss` (24-hour format)               |  Required         | Date |
 
 
 ###### Schedule Response Body
@@ -280,6 +280,6 @@ HTTP Status: `204 NO CONTENT`
     "movieId": 8,
     "cinemaId": 5,
     "startDateTime": "2017-05-12 17:00:00",
-    "endDateTime": "2017-05-12 20:30:00"
+    "endDateTime": "2017-05-12 18:30:00"
 }
 ```
