@@ -31,6 +31,7 @@
 ##### Request
 GET: `/api/v1/movie`
 
+#### Params
 | Filter |   Type   |Required   | Description |Possible Values   |
 |----------------|----------------|--------------|--------------|--------------|
 | name           | String           | Optional   | Return only list of movies with the containing `name` | |
