@@ -250,20 +250,20 @@ HTTP Status: `204 NO CONTENT`
 ###### Schedule Request Body
 ```json
 {
-  "movieId": 1,
-  "cinemaId": 2,
-  "startDateTime": "2017-01-25 18:25:43",
-  "endDateTime": "2017-01-25 20:25:43"
+  "movie": { "id": 3  },
+  "cinema": { "id": 39 },
+  "startDateTime": "2017-05-18 09:00:00 +0800",
+  "endDateTime": "2017-05-18 10:30:00 +0800"
 }
 ```
 ###### Schedule Response Body
 ```json
 {
   "id": 1,
-  "movieId": 1,
+  "movieId": 3,
   "cinemaId": 2,
-  "startDateTime": "2017-01-25 18:25:43",
-  "endDateTime": "2017-01-25 20:25:43"
+  "startDateTime": "2017-05-18 09:00:00",
+  "endDateTime": "2017-05-18 10:30:00"
 }
 ```
 
