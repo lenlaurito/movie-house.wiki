@@ -33,7 +33,7 @@ GET: `/api/v1/movie`
 
 | Filter |   Type   |Required   | Description |Possible Values   |
 |----------------|----------------|--------------|--------------|--------------|
-| name           | String           | Optional   | Return only list of movies with the containing name | |
+| name           | String           | Optional   | Return only list of movies with the containing `name` | |
 | genre          | String           | Optional   | Return only list of movies with the given `genre` |<ul><li>`ACTION`</li><li>`ADVENTURE`</li><li>`COMEDY`</li><li>`HORROR`</li><li>`SCIENCE_FICTION`</li></ul> |
 | offset         | Integer           | Optional   | Required with `max`, return list of movies starting with `offset` | |
 | max            | Integer           | Optional   | Required with `offset`, return `max` list of movies  | |
