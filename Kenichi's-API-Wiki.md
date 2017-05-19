@@ -190,7 +190,7 @@ Body:
 * #### Request
 GET: `/api/v1/cinema`
 
-Params: offset, max, type
+Params: type
 
 Body:
 -none-
