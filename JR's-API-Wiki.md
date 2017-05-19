@@ -260,7 +260,7 @@ HTTP Status: `204 NO CONTENT`
     "movieId": 8,
     "cinemaId": 5,
     "startDateTime": "2017-05-12 17:00:00",
-    "endDateTime": "2017-05-12 20:30:00"
+    "endDateTime": "2017-05-12 18:30:00"
 }
 ```
 
