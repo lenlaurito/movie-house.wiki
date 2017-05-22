@@ -171,8 +171,8 @@
 {
   "movie": {"id": 5},		
   "cinema": {"id": 1},
-  "startDateTime": "11/2/17 6:00 +0800",
-  "endDateTime": "11/2/17 7:00 +0800"
+  "startDateTime": "2011-2-17 6:00 +0800",
+  "endDateTime": "2011-2-17 7:00 +0800"
 }
 ```
 ##### Response
@@ -192,8 +192,8 @@
         "name": "Cinema Name",
         "type": "STANDARD"
   },
-  "startDateTime": "11/2/17 6:00 +0800",
-  "endDateTime": "11/2/17 7:00 +0800"
+  "startDateTime": "2011-2-17 6:00 +0800",
+  "endDateTime": "2011-2-17 7:00 +0800"
 }
 ```
 ##### Schedule Field Values
