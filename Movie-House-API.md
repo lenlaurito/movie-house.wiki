@@ -7,6 +7,7 @@
    * [Filter by Genre](#show-movies-by-genre)
    * [Filter by Name](#show-movies-by-name)
    * [Filter by Genre and Name](#show-movies-by-genre-and-name)
+   * [Filter by ID](#show-movies-by-id)
 * [Add Movie Schedule](#add-movie-schedule)
 * [Update Movie Schedule](#update-movie-schedule)
 * [Delete Movie Schedule](#delete-movie-schedule)
@@ -14,6 +15,7 @@
    * [No Filter](#show-movie-schedules)
    * [Filter by Movie](#show-movie-schedules-by-movie)
    * [Filter by Date](#show-movie-schedules-by-day)
+   * [Filter by ID](#show-movie-schedules-by-id)
 
 ### Add Movie
 
@@ -22,6 +24,19 @@ Request:
 `POST /api/v1/movie`
 
 Status Code: 201
+
+Request Body: [Add Movie Response](#movie-response)
+
+Sample Request Body:
+
+```json
+{
+    "name": "The Invisible Guest",
+    "genre": "Psychological",
+    "duration": "1:45:00",
+    "description": "sehgerhnjlgsndfjk"
+} 
+```
 
 Response Body: [Movie Response](#movie-response)
 
@@ -47,11 +62,11 @@ Sample Request:
 
 `PUT /api/v1/movie/1`
 
-Status Code: 200
+Status Code: 200 or 204
 
-Response Body: [Movie Response](#movie-response)
+Request Body: [Update Movie Response](#movie-response)
 
-Sample Response Body:
+Sample Request Body:
 
 ```json
 {
@@ -62,6 +77,8 @@ Sample Response Body:
     "description": "updated movie"
 } 
 ```
+
+Response Body: None
 
 ### Delete Movie
 
@@ -112,7 +129,7 @@ Sample Response Body:
 
 Request:
 
-`GET /api/v1/movie/{genre}`
+`GET /api/v1/movie?genre={genre}`
 
 Parameters:
 
@@ -126,7 +143,7 @@ Status Code: 200
 
 Sample Request:
 
-`GET /api/v1/movie/genre=Psychological&offset=1&max=2`
+`GET /api/v1/movie?genre=Psychological&offset=1&max=2`
 
 Sample Response Body:
 
@@ -153,7 +170,7 @@ Sample Response Body:
 
 Request:
 
-`GET /api/v1/movie/{name}`
+`GET /api/v1/movie?name={name}`
 
 Parameters:
 
@@ -167,7 +184,7 @@ Status Code: 200
 
 Sample Request:
 
-`GET /api/v1/movie/name=Die Hard&offset=1&max=2`
+`GET /api/v1/movie?name=Die Hard&offset=1&max=2`
 
 Sample Response Body:
 
@@ -194,7 +211,7 @@ Sample Response Body:
 
 Request:
 
-`GET /api/v1/movie/{genre}&{name}`
+`GET /api/v1/movie?genre={genre}&name={name}`
 
 Parameters:
 
@@ -209,7 +226,7 @@ Status Code: 200
 
 Sample Request:
 
-`GET /api/v1/movie/genre=Action&name=Die Hard&offset=1&max=2`
+`GET /api/v1/movie?genre=Action&name=Die Hard&offset=1&max=2`
 
 Sample Response Body:
 
@@ -232,6 +249,36 @@ Sample Response Body:
 ]
 ```
 
+### Show Movies by ID
+
+Request:
+
+`GET /api/v1/movie?id={id}`
+
+Parameters:
+
+| Field       | Description                  | Required            | 
+| ----------- |:---------------------------: | ------------------- |
+| id          | id of the movie              | true                |
+
+Status Code: 200
+
+Sample Request:
+
+`GET /api/v1/movie?id=1`
+
+Sample Response Body:
+
+```json
+{
+    "id": 1,
+    "name": "Die Hard",
+    "genre": "Action",
+    "duration": "1:45:00",
+    "description": "sehgerhnjlgsndfjk"
+}
+```
+
 ### Add Movie Schedule
 
 Request: 
@@ -240,9 +287,9 @@ Request:
 
 Status Code: 201
 
-Response Body: [Movie Schedule Response](#movie-schedule-response)
+Request Body: [Add Movie Schedule](#movie-schedule-response)
 
-Sample Response Body:
+Sample Request Body: 
 
 ```json
 {
@@ -252,11 +299,28 @@ Sample Response Body:
 } 
 ```
 
+Response Body: [Movie Schedule Response](#movie-schedule-response)
+
+Sample Response Body:
+
+```json
+{
+    "id": 1,
+    "startDateTime": "01/25/2019",
+    "endDateTime": "02/01/2019",
+    "movieId": 1,
+    "name": "Avengers: Infinity War",
+    "genre": "Action",
+    "duration": "2:30:00",
+    "description": "asfshugujhjus"
+} 
+```
+
 ### Update Movie Schedule
 
 Request:
 
-`PUT /api/v1/movie-schedule/{movieId}`
+`PUT /api/v1/movie-schedule/{id}`
 
 Sample Request:
 
@@ -264,25 +328,26 @@ Sample Request:
 
 Status Code: 200
 
-Response Body: [Movie Response](#movie-schedule-response)
+Request Body: [Movie Response](#movie-schedule-response)
 
-```
-
-Sample Response Body:
+Sample Request Body:
 
 ```json
 {
-    "movieId": 1,
+    "id": 1,
     "startDateTime": "01/25/2019",
-    "endDateTime": "02/08/2019"
+    "endDateTime": "02/08/2019",
+    "movieId": 1
 } 
 ```
+
+Response Body: None
 
 ### Delete Movie Schedule
 
 Request:
 
-`DELETE /api/v1/movie-schedule/{movieId}`
+`DELETE /api/v1/movie-schedule/{id}`
 
 Sample Request:
 
@@ -307,14 +372,24 @@ Sample Response Body:
 ```json
 [
     {
-        "movieId": 1,
+        "id": 1,
         "startDateTime": "01/25/2019",
-        "endDateTime": "02/08/2019"
+        "endDateTime": "02/08/2019",
+        "movieId": 1,
+        "name": "Avengers: Infinity War",
+        "genre": "Action",
+        "duration": "2:30:00",
+        "description": "asfshugujhjus"
     },
     {
-       "movieId": 2,
+       "id": 2,
        "startDateTime": "02/09/2019",
-       "endDateTime": "02/16/2019"
+       "endDateTime": "02/16/2019",
+       "movieId": 1,
+       "name": "Avengers: Infinity War",
+       "genre": "Action",
+       "duration": "2:30:00",
+       "description": "asfshugujhjus"
     }
 ]
 ```
@@ -323,7 +398,7 @@ Sample Response Body:
 
 Request:
 
-`GET /api/v1/movie-schedule/{movieId}`
+`GET /api/v1/movie-schedule?movieId={movieId}`
 
 Parameters:
 
@@ -337,21 +412,31 @@ Status Code: 200
 
 Sample Request:
 
-`GET /api/v1/movie-schedule/movieId=1&offset=1&max=2`
+`GET /api/v1/movie-schedule?movieId=1&offset=1&max=2`
 
 Sample Response Body:
 
 ```json
 [
     {
-        "movieId": 1,
+        "id": 1,
         "startDateTime": "01/25/2019",
-        "endDateTime": "02/08/2019"
+        "endDateTime": "02/08/2019",
+        "movieId": 1,
+        "name": "Avengers: Infinity War",
+        "genre": "Action",
+        "duration": "2:30:00",
+        "description": "asfshugujhjus"
     },
     {
-        "movieId": 1,
+        "id": 2,
         "startDateTime": "01/25/2019",
-        "endDateTime": "02/08/2019"
+        "endDateTime": "02/08/2019",
+        "movieId": 1,
+        "name": "Avengers: Infinity War",
+        "genre": "Action",
+        "duration": "2:30:00",
+        "description": "asfshugujhjus"
     }
 ]
 ```
@@ -360,7 +445,7 @@ Sample Response Body:
 
 Request:
 
-`GET /api/v1/movie-schedule/{startDateTime}`
+`GET /api/v1/movie-schedule?startDateTime={startDateTime}`
 
 Parameters:
 
@@ -374,38 +459,87 @@ Status Code: 200
 
 Sample Request:
 
-`GET /api/v1/movie-schedule/startDateTime=01252019&offset=1&max=2`
+`GET /api/v1/movie-schedule?startDateTime=startDateTime=01252019&offset=1&max=2`
 
 Sample Response Body:
 
 ```json
 [
     {
-        "movieId": 1,
+        "id": 1,
         "startDateTime": "01/25/2019 ",
-        "endDateTime": "02/08/2019"
+        "endDateTime": "02/08/2019",
+        "movieId": 1,
+        "name": "Avengers: Infinity War",
+        "genre": "Action",
+        "duration": "2:30:00",
+        "description": "asfshugujhjus"
     },
     {
-        "movieId": 2,
+        "id": 2,
         "startDateTime": "01/25/2019",
-        "endDateTime": "02/01/2019"
+        "endDateTime": "02/01/2019",
+        "movieId": 1,
+        "name": "Avengers: Infinity War",
+        "genre": "Action",
+        "duration": "2:30:00",
+        "description": "asfshugujhjus"
     }
 ]
 ```
 
+### Show Movie Schedules by ID
+
+Request:
+
+`GET /api/v1/movie-schedule?id={id}`
+
+Parameters:
+
+| Field         | Description                 | Required            | 
+| ------------- |:---------------------------:| ------------------- |
+| id            | id of Movie Schedule        | true                |
+
+Status Code: 200
+
+Sample Request:
+
+`GET /api/v1/movie-schedule?id=1`
+
+Sample Response Body:
+
+```json
+{
+    "id": 1,
+    "startDateTime": "01/25/2019 ",
+    "endDateTime": "02/08/2019",
+    "movieId": 1,
+    "name": "Avengers: Infinity War",
+    "genre": "Action",
+    "duration": "2:30:00",
+    "description": "asfshugujhjus"
+}
+```
+
 ### Movie Response
 
-| Field       | Description              |
-| ----------- |:------------------------:|
-| name        | Name of the movie        |
-| genre       | Genre of the movie       |
-| duration    | Duration of the movie    |
-| description | Description of the movie |
+| Field       | Description              | Required                   |
+| ----------- |:------------------------:| -------------------------- |
+| id          | ID of the movie          | false (default: increment) |
+| name        | Name of the movie        | true                       |
+| genre       | Genre of the movie       | true                       |
+| duration    | Duration of the movie    | true                       |
+| description | Description of the movie | true                       |
 
 ### Movie Schedule Response
 
-| Field         | Description                               |  
-| ------------- |:-----------------------------------------:|
-| movieId       | ID of the movie                           |
-| startDateTime | Date when movie will be played            |
-| endDateTime   | Date when movie will stop being played    |
+| Field         | Description                               | Required                   | 
+| ------------- |:-----------------------------------------:| -------------------------- |
+| id            | ID of the movie schedule                  | false (default: increment) |
+| startDateTime | Date when movie will be played            | true                       |
+| endDateTime   | Date when movie will stop being played    | true                       |
+| movieId       | ID of the movie                           | true                       |
+| name          | name of the movie                         | false                      |
+| genre         | genre of the movie                        | false                      |
+| duration      | duration of the movie                     | false                      |
+| description   | description of the movie                  | false                      |
