@@ -309,10 +309,13 @@ Sample Response Body:
     "startDateTime": "01/25/2019",
     "endDateTime": "02/01/2019",
     "movieId": 1,
-    "name": "Avengers: Infinity War",
-    "genre": "Action",
-    "duration": "2:30:00",
-    "description": "asfshugujhjus"
+    "movie": {
+        "id": 1,
+        "name": "Avengers: Infinity War",
+        "genre": "Action",
+        "duration": "2:30:00",
+        "description": "asfshugujhjus"
+    }
 } 
 ```
 
@@ -376,20 +379,26 @@ Sample Response Body:
         "startDateTime": "01/25/2019",
         "endDateTime": "02/08/2019",
         "movieId": 1,
-        "name": "Avengers: Infinity War",
-        "genre": "Action",
-        "duration": "2:30:00",
-        "description": "asfshugujhjus"
+        "movie": {
+            "id": 1,
+            "name": "Avengers: Infinity War",
+            "genre": "Action",
+            "duration": "2:30:00",
+            "description": "asfshugujhjus"
+        }
     },
     {
        "id": 2,
        "startDateTime": "02/09/2019",
        "endDateTime": "02/16/2019",
        "movieId": 1,
-       "name": "Avengers: Infinity War",
-       "genre": "Action",
-       "duration": "2:30:00",
-       "description": "asfshugujhjus"
+       "movie": {
+            "id": 1,
+            "name": "Avengers: Infinity War",
+            "genre": "Action",
+            "duration": "2:30:00",
+            "description": "asfshugujhjus"
+        }
     }
 ]
 ```
@@ -423,20 +432,26 @@ Sample Response Body:
         "startDateTime": "01/25/2019",
         "endDateTime": "02/08/2019",
         "movieId": 1,
-        "name": "Avengers: Infinity War",
-        "genre": "Action",
-        "duration": "2:30:00",
-        "description": "asfshugujhjus"
+        "movie": {
+            "id": 1,
+            "name": "Avengers: Infinity War",
+            "genre": "Action",
+            "duration": "2:30:00",
+            "description": "asfshugujhjus"
+        }
     },
     {
         "id": 2,
         "startDateTime": "01/25/2019",
         "endDateTime": "02/08/2019",
         "movieId": 1,
-        "name": "Avengers: Infinity War",
-        "genre": "Action",
-        "duration": "2:30:00",
-        "description": "asfshugujhjus"
+        "movie": {
+            "id": 1,
+            "name": "Avengers: Infinity War",
+            "genre": "Action",
+            "duration": "2:30:00",
+            "description": "asfshugujhjus"
+        }
     }
 ]
 ```
@@ -470,20 +485,26 @@ Sample Response Body:
         "startDateTime": "01/25/2019 ",
         "endDateTime": "02/08/2019",
         "movieId": 1,
-        "name": "Avengers: Infinity War",
-        "genre": "Action",
-        "duration": "2:30:00",
-        "description": "asfshugujhjus"
+        "movie": {
+            "id": 1,
+            "name": "Avengers: Infinity War",
+            "genre": "Action",
+            "duration": "2:30:00",
+            "description": "asfshugujhjus"
+        }
     },
     {
         "id": 2,
         "startDateTime": "01/25/2019",
         "endDateTime": "02/01/2019",
         "movieId": 1,
-        "name": "Avengers: Infinity War",
-        "genre": "Action",
-        "duration": "2:30:00",
-        "description": "asfshugujhjus"
+        "movie": {
+            "id": 1,
+            "name": "Avengers: Infinity War",
+            "genre": "Action",
+            "duration": "2:30:00",
+            "description": "asfshugujhjus"
+        }
     }
 ]
 ```
@@ -514,10 +535,13 @@ Sample Response Body:
     "startDateTime": "01/25/2019 ",
     "endDateTime": "02/08/2019",
     "movieId": 1,
-    "name": "Avengers: Infinity War",
-    "genre": "Action",
-    "duration": "2:30:00",
-    "description": "asfshugujhjus"
+    "movie": {
+        "id": 1,
+        "name": "Avengers: Infinity War",
+        "genre": "Action",
+        "duration": "2:30:00",
+        "description": "asfshugujhjus"
+    }
 }
 ```
 
@@ -539,7 +563,5 @@ Sample Response Body:
 | startDateTime | Date when movie will be played            | true                       |
 | endDateTime   | Date when movie will stop being played    | true                       |
 | movieId       | ID of the movie                           | true                       |
-| name          | name of the movie                         | false                      |
-| genre         | genre of the movie                        | false                      |
-| duration      | duration of the movie                     | false                      |
-| description   | description of the movie                  | false                      |
+| movie         | Movie that has the same id as the movieId | false                      |
+
