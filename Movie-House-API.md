@@ -70,7 +70,6 @@ Sample Request Body:
 
 ```json
 {
-    "id": 1,
     "name": "The Invisible Guest",
     "genre": "Psychological",
     "duration": "1:45:00",
@@ -253,7 +252,7 @@ Sample Response Body:
 
 Request:
 
-`GET /api/v1/movie?id={id}`
+`GET /api/v1/movie/{id}`
 
 Parameters:
 
@@ -265,7 +264,7 @@ Status Code: 200
 
 Sample Request:
 
-`GET /api/v1/movie?id=1`
+`GET /api/v1/movie/1`
 
 Sample Response Body:
 
@@ -308,7 +307,6 @@ Sample Response Body:
     "id": 1,
     "startDateTime": "01/25/2019",
     "endDateTime": "02/01/2019",
-    "movieId": 1,
     "movie": {
         "id": 1,
         "name": "Avengers: Infinity War",
@@ -329,7 +327,7 @@ Sample Request:
 
 `PUT /api/v1/movie-schedule/1`
 
-Status Code: 200
+Status Code: 200 or 204
 
 Request Body: [Movie Response](#movie-schedule-response)
 
@@ -337,7 +335,6 @@ Sample Request Body:
 
 ```json
 {
-    "id": 1,
     "startDateTime": "01/25/2019",
     "endDateTime": "02/08/2019",
     "movieId": 1
@@ -378,7 +375,6 @@ Sample Response Body:
         "id": 1,
         "startDateTime": "01/25/2019",
         "endDateTime": "02/08/2019",
-        "movieId": 1,
         "movie": {
             "id": 1,
             "name": "Avengers: Infinity War",
@@ -391,7 +387,6 @@ Sample Response Body:
        "id": 2,
        "startDateTime": "02/09/2019",
        "endDateTime": "02/16/2019",
-       "movieId": 1,
        "movie": {
             "id": 1,
             "name": "Avengers: Infinity War",
@@ -431,7 +426,6 @@ Sample Response Body:
         "id": 1,
         "startDateTime": "01/25/2019",
         "endDateTime": "02/08/2019",
-        "movieId": 1,
         "movie": {
             "id": 1,
             "name": "Avengers: Infinity War",
@@ -444,7 +438,6 @@ Sample Response Body:
         "id": 2,
         "startDateTime": "01/25/2019",
         "endDateTime": "02/08/2019",
-        "movieId": 1,
         "movie": {
             "id": 1,
             "name": "Avengers: Infinity War",
@@ -484,7 +477,6 @@ Sample Response Body:
         "id": 1,
         "startDateTime": "01/25/2019 ",
         "endDateTime": "02/08/2019",
-        "movieId": 1,
         "movie": {
             "id": 1,
             "name": "Avengers: Infinity War",
@@ -497,7 +489,6 @@ Sample Response Body:
         "id": 2,
         "startDateTime": "01/25/2019",
         "endDateTime": "02/01/2019",
-        "movieId": 1,
         "movie": {
             "id": 1,
             "name": "Avengers: Infinity War",
@@ -513,7 +504,7 @@ Sample Response Body:
 
 Request:
 
-`GET /api/v1/movie-schedule?id={id}`
+`GET /api/v1/movie-schedule/{}id`
 
 Parameters:
 
@@ -525,7 +516,7 @@ Status Code: 200
 
 Sample Request:
 
-`GET /api/v1/movie-schedule?id=1`
+`GET /api/v1/movie-schedule/1`
 
 Sample Response Body:
 
@@ -534,7 +525,6 @@ Sample Response Body:
     "id": 1,
     "startDateTime": "01/25/2019 ",
     "endDateTime": "02/08/2019",
-    "movieId": 1,
     "movie": {
         "id": 1,
         "name": "Avengers: Infinity War",
