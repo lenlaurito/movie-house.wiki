@@ -453,13 +453,14 @@ Sample Response Body:
 
 Request:
 
-`GET /api/v1/movie-schedule?startDateTime={startDateTime}`
+`GET /api/v1/movie-schedule?startDateTime={startDateTime}&endDateTime{endDateTime}`
 
 Parameters:
 
 | Field         | Description                  | Required            | 
 | ------------- |:---------------------------: | ------------------- |
 | startDateTime | Date of Movie Schedule       | true                |
+| endDateTime | Date of Movie Schedule       | true                |
 | offset        | Starting point of pagination | false (default: 1)  |
 | max           | Maximum number of offset     | false (default: 10) |
 
@@ -467,7 +468,7 @@ Status Code: 200
 
 Sample Request:
 
-`GET /api/v1/movie-schedule?startDateTime=startDateTime=01252019&offset=1&max=2`
+`GET /api/v1/movie-schedule?startDateTime=01252019T08:00:00.00&endDateTime=1252019T20:00:00.00
 
 Sample Response Body:
 
